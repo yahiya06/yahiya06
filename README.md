@@ -1,4 +1,4 @@
-# Hi, I'm Yahiya Khan 👋
+# Hi, I'm Yahiya Khan 
 
 **Java Backend Developer** | B.Tech CSE student (2027) | Indore, India
 
