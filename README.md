@@ -39,7 +39,7 @@ Everything runs together with Docker Compose.
 ## 📚 Currently learning
 
 - Core Java in depth: Collections internals, multithreading, Java 8+ features
-- Spring Data JPA, Spring Security with JWT, testing with JUnit and Mockito
+- Spring Data JPA, Spring Security with JWT and Mockito
 - Data Structures & Algorithms in Java: [Java-DSA](https://github.com/yahiya06/Java-DSA)
 
 ## 📌 Projects
